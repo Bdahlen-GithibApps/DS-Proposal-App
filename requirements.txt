@@ -1,0 +1,6 @@
+nicegui
+python-docx
+requests
+beautifulsoup4
+lxml
+urllib3
